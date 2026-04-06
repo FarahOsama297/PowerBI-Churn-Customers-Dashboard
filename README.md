@@ -1,5 +1,3 @@
-طبعًا 👌 خدي النسخة دي كوبي عندك:
-
 # Power BI Dashboard - Customer Churn Analysis
 
 ## 📌 Overview
@@ -34,5 +32,3 @@ The dashboard is designed to:
 * Support **data-driven decision making** in telecom business analysis.
 
 ---
-
-تحبي أجهزلك نسخة بالعربي كمان عشان تبقى عندك اللغتين؟
